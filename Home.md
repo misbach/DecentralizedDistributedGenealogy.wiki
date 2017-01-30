@@ -4,6 +4,7 @@
 ## File format options:
 * https://en.wikipedia.org/wiki/JSON-LD
 * gedcomx http://www.gedcomx.org/
+* STEMMA http://www.familyhistorydata.parallaxview.co/
 
 ## Steps to run the IPFS server/client
 1. Install IPFS (https://ipfs.io/docs/install/)
