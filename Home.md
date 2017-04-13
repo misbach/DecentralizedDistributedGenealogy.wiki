@@ -4,7 +4,7 @@
 ## File format options:
 * GEDCOM X https://github.com/FamilySearch/gedcomx/blob/master/specifications/file-format-specification.md
 * GEDCOM X https://github.com/FamilySearch/gedcomx/blob/master/specifications/json-format-specification.md
-* https://en.wikipedia.org/wiki/JSON-LD
+* JSON-LD https://en.wikipedia.org/wiki/JSON-LD
 * STEMMA http://www.familyhistorydata.parallaxview.co/
 
 ## Steps to run the IPFS server/client
